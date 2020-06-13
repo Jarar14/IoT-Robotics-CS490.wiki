@@ -11,7 +11,7 @@ Equipment:
 
 **Screenshots**
 The image below shows the code used for this project
- ![](https://imgur.com/pDM6y1v)
+ ![](https://i.imgur.com/pDM6y1v.png)
 
 **Learnings From This Lesson**
 This was a good introductory project for this course as it allowed us to practice working with an Arduino and breadboard without complicating the revision process with advanced knowledge. I used some prior knowledge to connect the button to the Arduino, as it was not specified earlier, and the lack of connections prevented me from enabling the green LED. This project is also a good introduction to delving into Github, and learning how to create descriptive wikis to match the content at hand.
