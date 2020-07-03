@@ -7,6 +7,8 @@ This project delved into a Arduino-integrated Raspberry Pi project, with a light
 
 The related code is available on this Github repository (_Arduino Twitterbot_), with comments to illustrate the function of each section
 
+Team: Jarar, Sushant, Anshit, Emmanuel
+
 Equipment:
 * Arduino Uno R3
 * Raspberry Pi
