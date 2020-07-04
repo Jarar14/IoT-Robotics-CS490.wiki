@@ -11,7 +11,10 @@ Equipment:
 * 3 LEDs (1 green, 2 red)
 * Button
 
-**Screenshots**
+**Screenshots and Video**
+
+[Video Demonstration](https://www.youtube.com/watch?v=hwXv7Z5B7Og)
+
 The image below shows the code used for this project
  ![](https://i.imgur.com/pDM6y1v.png)
 
