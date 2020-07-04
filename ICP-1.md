@@ -1,8 +1,7 @@
 **Description**
 This project entailed an Arduino-based design that allows the user to alternate between a constantly lit green LED, and 2 flashing red LED. If the user holds the button down, the two red LED's will blink in succession, with a set delay (200ms in this case). Releasing the button stops the flashing red LEDs and the green LED will turn on. 
 
-Team: Jarar, Sushant, Anshit, Emmanuel
-
+Team: Jarar Bangash, Sushant Acharya, Anshit Saxena, Emmanuel Lagamon
 Equipment:
 * Arduino Uno R3
 * Breadboard and wires
