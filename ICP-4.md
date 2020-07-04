@@ -16,7 +16,9 @@ Equipment:
 * Breadboard and wires
 * Light sensor (3-pin)
 
-**Screenshots**
+**Screenshots and Video**
+
+[Video Demonstration](https://www.youtube.com/watch?v=9swJZKpY9xo)
 
 The image below displays how the tweets appear on Twitter.
 
