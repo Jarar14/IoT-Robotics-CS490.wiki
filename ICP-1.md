@@ -13,7 +13,7 @@ Equipment:
 
 **Screenshots and Video**
 
-[Video Demonstration](https://www.youtube.com/watch?v=hwXv7Z5B7Og)
+_[Video Demonstration](https://www.youtube.com/watch?v=hwXv7Z5B7Og)_
 
 The image below shows the code used for this project
 
