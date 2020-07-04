@@ -1,7 +1,7 @@
-# Introduction
+**Introduction**
 For the ICP 8, we had to work with Node-red. The lecture explored some of the important nodes in node-red like switch node, change node, RBE node and Range node. We had to work with those for the ICP.
 
-# Requirements
+**Requirements**
 * Node-Red
 
 # Process
@@ -18,8 +18,7 @@ For the switch node, we made a random number generator in node-red as shown in t
 The purpose of the range node is to linearly scale an input value. To demonstrate this, we had had three inject nodes that injected three seperate numeric values. These three inject would be linked to the same range node. The range node would then map the input range from 1 to 10 and to the target range of 0 to 255.
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/ICP%208/Screenshot/Range%20Node.PNG)
 
-## RBE Node
+RBE Node
 The RBE (Report by exception) node passes data only when it has been changed. This works on both number and string. For the demonstration, we had two inject nodes with different values. Both these inject nodes were then connected to a RBE node. The RBE node had the condition to block the msg.payload unless the value changed. This node was then connected to a debug node to print out the result. With this demonstration, if we injected the same inject node in succession, it would only print out once then block the subsequent injection unless it was changed.
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/ICP%208/Screenshot/Range%20Node.PNG)
 
-# Video Link
