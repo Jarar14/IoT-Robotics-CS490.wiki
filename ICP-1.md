@@ -16,6 +16,7 @@ Equipment:
 [Video Demonstration](https://www.youtube.com/watch?v=hwXv7Z5B7Og)
 
 The image below shows the code used for this project
+
  ![](https://i.imgur.com/pDM6y1v.png)
 
 **Learnings From This Lesson**
