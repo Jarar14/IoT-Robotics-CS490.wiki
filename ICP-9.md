@@ -47,6 +47,7 @@ For the second part we interfaced a DHT temperature and humidity sensor with Ras
 
 # Video Link
 https://youtu.be/DuZ3IZcXk54
+
 https://www.youtube.com/watch?v=qfwcMDb5Qug
 
 
