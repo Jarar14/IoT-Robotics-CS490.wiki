@@ -24,8 +24,7 @@ Firstly we connected an LED and button to the Raspberry pi through a breadboard,
 For the second part we interfaced a DHT temperature and humidity sensor with Raspberry Pi. First, we displayed the result directly into the node-red dashboard and then directly to twitter through the node-red as well.
 
 ## LED Button Setup
-![](https://lh3.googleusercontent.com/oyqcXwmo2YVnR-Per8qyZQTiOgMn74z_NYXkVRDWEMXdelixCxTiaFUA-2AUoJRfatM2vPcAmVCxUiCW8rC9NbYzaEKdJ4gV4jmin8YuukHFMNMgbhrgOkK_V0FxwBl1GS4oHebxIUZG6ehZgsFkNJX63Gtg5_mj9Zw1ih3s4PYT3nWwZC8DsQEu8K4vEAydVK9TLk3aNQcyN-QUjnejBI2UfsMcD0kOCdNIeD_z9k_CXxduujCFcbmHkqRfepxy_MCAIZn8p9PXyG29le2rKS-rQuzgpVbBtYcw8PSdFBQ8sK8ydA0_GvSzRQcyx5FME4WxiKVIhi7kbafkgNRuoHWyXhC9qoCAM93E_2tLT8EEWiEOKz9shyCCcu6n4fahZsqNYnIqeWVfzbnjkZaie-KSCeCQvxZwYGvBIfQ4ZmRWvSnu8RSBagXuX8c_Uy9DHlQYGu_ucAzH6OS1ajUJ2CD3qF2EZMPcVDn5Fm1mPbgxqPnYlXV2oLPHgeoz5ErNi8ivkBPNOxEgv5FZt2qEfAXsDwYTuBUGw_RKVmaWo8DKl-3_KDHcRfqn-Q5CtMpv3s4H3nIZs7xYi_BGXkvZbvrCCE1hC6CpLZPshqjIEX1NVEG9ues_hhtS7h-NH-QPfuORMqKYcNjbGCAM55aIrtONUMnyQl6qOl96CzIjJgDWc9mKIuWF6wprJzr1p00=w493-h657-no?authuser=0
-)
+![](https://i.ibb.co/xsL8hpG/setup.jpg)
 
 ## Circuit Setup
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/ICP%209/Screenshot/20200712_195402.jpg)
